@@ -1,0 +1,1404 @@
+@font-face {
+    font-family: Schibsted_Grotesk;
+    src: url(./My\ fonts/Schibsted_Grotesk);
+}
+
+@font-face {
+    font-family: Doto;
+    src: url(./My\ fonts/Doto);
+}
+
+@font-face {
+    font-family: QuickSand;
+    src: url(./My\ fonts/Quicksand);
+}
+@font-face {
+    font-family: Rubik;
+    src: url(./My\ fonts/Rubik);
+}
+@font-face {
+    font-family: Goldman;
+    src: url(./My\ fonts/Goldman);
+}
+@font-face {
+    font-family: Karla;
+    src: url(./My\ fonts/Karla);
+}
+@font-face {
+    font-family: 'Times New Roman', Times, serif;
+    src: url("./My\ fonts/Times_New_Roman");
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+    -webkit-box-sizing: border-box;
+            box-sizing: border-box;
+}
+
+body, html {
+    height: auto;
+    overflow-x: hidden;
+    overflow-y: auto; 
+}
+
+[data-scroll-container] {
+    overflow: hidden;
+}
+
+.unique-cursor {
+    height: 50px;
+    width: 50px;
+    border-radius: 50%;
+    border: 1px solid white;
+    position: fixed;
+    z-index: 1000;    
+    mix-blend-mode: difference;
+    -webkit-transform: translate(-50%,-50%);
+        -ms-transform: translate(-50%,-50%);
+            transform: translate(-50%,-50%);
+}
+
+.loader {
+    height: 100%;
+    width: 100%;
+    background-color: rgb(0, 0, 0);
+    z-index: 9999999 !important;
+    position: fixed;
+    padding-top: 9vw;
+    padding-left: 10vw;
+}
+
+.loader .line {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    color: white;
+}
+
+.line .line1-part1 {
+    font-size: 9vw;
+    color: beige;
+    font-style: italic;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    font-family: Schibsted_Grotesk;
+    border: 1px solid white;
+    padding: 0 1vh;
+    margin-right: 51px;
+    width: 19vw;
+}
+.line1-part1 h5,h6 {
+    font-weight: 200;
+    font-size: 7vw;
+    padding-top: 2vh;
+}
+
+.line h1 {
+    font-size: 7vw;
+    font-family: Doto;
+}
+
+.line h2 {
+    margin-left: 40px;
+    font-size: 6.5vw;
+    border: 1px solid white;
+    padding-top: 1vw;
+    font-style: italic;
+    -webkit-animation: nowy 0.7s ease 0s infinite alternate forwards;
+            animation: nowy 0.7s ease 0s infinite alternate forwards;
+}
+
+.message {
+    position: absolute;
+    top: 25vh;
+    left : 74vw;
+    height: 12vh;
+    width: 20vw;
+    border: 2px solid white;
+    padding-left: 3vw;
+    padding-top: 1vw;
+    overflow: hidden;
+}
+
+.message h3 {
+    color: rgb(222, 61, 61);
+    font-size: 2.5vh;
+    font-family: QuickSand;
+    font-weight: 400;
+}
+
+@-webkit-keyframes nowy {
+    from {
+        font-family: 'Times New Roman', Times, serif;
+    }
+    to {
+        font-family: Rubik;
+        font-weight: 100;
+        font-size: 7vw;
+    }
+}
+
+@keyframes nowy {
+    from {
+        font-family: 'Times New Roman', Times, serif;
+    }
+    to {
+        font-family: Rubik;
+        font-weight: 100;
+        font-size: 7vw;
+    }
+}
+
+.main {
+    position: relative;
+    background: rgb(16, 16, 16);
+}
+
+.landing-page {
+    height: 100vh;
+    width: 100%;
+    background-size: cover;
+}
+.landing-page .navBar {
+    width: 100%;
+    height: 10vh;
+    /* background-color: crimson; */
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    gap: 3.5vw;
+    padding: 2.3vw 4.5vw;
+}
+
+.navBar h2 {
+    color: rgb(228, 228, 228);
+    font-family: Rubik;
+    font-weight: 400;
+    font-size: 20px;
+    cursor: pointer;
+}
+.ri-account-circle-fill {
+    font-size: 40px;
+    color: white;
+    cursor: pointer;
+}
+
+.landing-page .content {
+    height: 89vh;
+    width: 100%;
+    /* background-color: burlywood; */
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+}
+
+.content .div1,.div2,.div3 {
+    height: 100%;
+    width: 30.5%;
+}
+
+.div1 {
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: end;
+        -ms-flex-align: end;
+            align-items: flex-end;
+}
+.div1 h1 {
+    font-family: Goldman;
+    font-size: 15vw;
+    color: white;
+    pointer-events: none;
+    cursor: none;
+}
+
+.div2 {
+    /* background-color: pink; */
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+}
+.div2 img {
+    -webkit-animation: landing-logo 5s linear infinite;
+            animation: landing-logo 5s linear infinite;
+}
+@-webkit-keyframes landing-logo {
+    from {
+        -webkit-transform: rotate(0deg);
+                transform: rotate(0deg);
+      }
+      to {
+        -webkit-transform: rotate(360deg);
+                transform: rotate(360deg);
+      }
+}
+@keyframes landing-logo {
+    from {
+        -webkit-transform: rotate(0deg);
+                transform: rotate(0deg);
+      }
+      to {
+        -webkit-transform: rotate(360deg);
+                transform: rotate(360deg);
+      }
+}
+
+.page2 {
+    height: 100vh;
+    width: 100%;
+    background-color: rgb(16, 16, 16);
+    padding: 5vw 0; 
+    position: relative;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+}
+.page2 .at {
+    height: 100%;
+    width: 40%;
+    padding-left: 6vw;
+    padding-right: 10vw;
+}
+.at h2 {
+    color: white;
+    font-family: Doto;
+    font-size: 2.5vh;
+    text-align: justify;
+    font-weight: 1000;
+}
+
+.page2 .for-video {
+    height: 70vh;
+    width: 60vw;
+    position: relative;
+    overflow: hidden;
+}
+.for-video video {
+    height: 100%;
+    width: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+}
+
+.video-cover {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+    z-index: 5;
+    background-color: black;
+    -webkit-transition: opacity 1s ease;
+    -o-transition: opacity 1s ease;
+    transition: opacity 1s ease;
+  }
+
+.for-video img {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+    -o-object-position: top;
+       object-position: top;
+}
+
+.page4 {
+    height: 300vh;
+    width: 100%;
+    background-color: #101010;
+    /* padding-right: 20vh; */
+    overflow: hidden;
+}
+.page4 h1 {
+    font-family: Goldman;
+    color: rgb(240, 240, 240);
+    font-size: 10vh;
+}
+.page4 .underline {
+    border: 1px solid rgb(255, 255, 255);
+}
+.page4 .head {
+    height: -webkit-fit-content;
+    height: -moz-fit-content;
+    height: fit-content;
+    width: 100%;
+    padding-top: 1vh;
+    padding-left: 70vh;
+    padding-bottom: 10vh;
+    /* background-color: crimson; */
+    padding-right: 10vw;
+}
+
+.page4 .sec-1 {
+    height: 70vh;
+    width: 100%;
+    /* background-color: blue; */
+    padding-left: 8vw;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-pack: space-evenly;
+        -ms-flex-pack: space-evenly;
+            justify-content: space-evenly;
+}
+
+.sec-1 .card-1 {
+    height: 120%;
+    width: 30%;
+    /* background-color: chartreuse; */
+    position: relative;
+    overflow: hidden;
+    aspect-ratio: 3 / 4; 
+    min-width: 220px;
+}
+
+.card-1 img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+    display: block;
+    pointer-events: none;
+}
+
+.sec-1 .card-2 {
+    height: 100%;
+    width: 30%;
+    /* background-color: indianred; */
+    position: relative;
+    overflow: hidden;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+}
+.card-2 img {
+    position: absolute;
+    width: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+}
+
+.card-2 .card-2-img-3 {
+    top: 13%;
+    width: 100%;
+}
+.card-2 .card-2-img-2 {
+    width: 90%;
+    top: 9%;
+}
+.card-2 .card-2-img-1 {
+    width: 80%;
+}
+
+.sec-1 .direction-1 {
+    height: 200px;
+    width: 200px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 50%;
+}
+
+.direction-1 .ri-arrow-left-down-line{
+    font-size: 30vh;
+    -webkit-text-stroke: 2px rgb(255, 255, 255);
+    color: transparent;
+}
+
+.sec-2 {
+    padding-top: 15vh;
+    height: 80vh;
+    width: 100%;
+    /* background-color: coral; */
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-pack: space-evenly;
+        -ms-flex-pack: space-evenly;
+            justify-content: space-evenly;
+}
+
+.direction-2 .ri-arrow-right-line{
+    font-size: 30vh;
+    -webkit-text-stroke: 2px rgb(255, 255, 255);
+    color: transparent;
+}
+.direction-2 {
+    height: 200px;
+    width: 200px;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    border: 2px solid rgb(255, 255, 255);
+    border-radius: 50%;
+}
+
+.sec-2 .sec-2-card-1 {
+    height: 100%;
+    width: 25%;
+    /* background-color: blueviolet; */
+    position: relative;
+}
+.sec-2-card-1 img {
+    height: 100%;
+    width: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+    -o-object-position: center;
+       object-position: center;
+    position: absolute;
+}
+.sec-2-card-1 .con {
+    position: absolute;
+    font-family: Karla;
+    font-size: 1.3vw;
+    padding: 0 2vw;
+    background-color: rgb(0, 0, 0);
+    color: white;
+    overflow: hidden;
+}
+.con h2 {
+    font-weight: 200;
+    line-height: 1.9vw;
+}
+
+.sec-2 .sec-2-card-2 {
+    height: 130%;
+    width: 25%;
+    /* background-color: blueviolet; */
+    position: relative;
+}
+.sec-2-card-2 .sec-2-card-2-img {
+    height: 100%;
+    width: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+    position: absolute;
+}
+.sec-2-card-2 h1 {
+    position: absolute;
+    font-size: 1.5vw;
+    top: 50%;
+    color: white;
+    background-color: black;
+    margin-left: 2vw;
+}
+
+.sec-2 .sec-2-card-3 {
+    margin-top: 5vw;
+    height: 130%;
+    width: 25%;
+    /* background-color: rgb(137, 226, 43); */
+    position: relative;
+}
+.sec-2-card-3 img {
+    height: 100%;
+    width: 100%;
+    -o-object-fit: cover;
+       object-fit: cover;
+    position: absolute;
+}
+
+.sec-3 {
+    margin-top: 20vh;
+    height: 70vh;
+    width: 100%;
+    position: relative;
+    /* background-color: darkgray; */
+    padding: 5vh 10vw;
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    -webkit-box-align: center;
+        -ms-flex-align: center;
+            align-items: center;
+    -webkit-box-pack: center;
+        -ms-flex-pack: center;
+            justify-content: center;
+    gap: 40vw;
+}
+
+.sec-3 .about_me {
+    width: 50%;
+}
+.about_me h1 {
+    font-size: 2vw;
+    font-weight: 100;
+}
+
+.sec-3 .that_me>img {
+    width: 50%;
+    height: 80%;
+    position: absolute;
+    top: 10%;
+    left: 50%;
+}
+
+@-webkit-keyframes wobble {
+    0%   { -webkit-transform: translateY(0) rotate(-1.6deg); transform: translateY(0) rotate(-1.6deg); }
+    50%  { -webkit-transform: translateY(-2%) rotate(1.6deg); transform: translateY(-2%) rotate(1.6deg); }
+    100% { -webkit-transform: translateY(0) rotate(-1.6deg); transform: translateY(0) rotate(-1.6deg); }
+  }
+
+@keyframes wobble {
+    0%   { -webkit-transform: translateY(0) rotate(-1.6deg); transform: translateY(0) rotate(-1.6deg); }
+    50%  { -webkit-transform: translateY(-2%) rotate(1.6deg); transform: translateY(-2%) rotate(1.6deg); }
+    100% { -webkit-transform: translateY(0) rotate(-1.6deg); transform: translateY(0) rotate(-1.6deg); }
+  }
+  .wobble-fallback {
+    -webkit-animation: wobble 5s ease-in-out infinite;
+            animation: wobble 5s ease-in-out infinite;
+    -webkit-transform-origin: center;
+        -ms-transform-origin: center;
+            transform-origin: center;
+  }
+  
+  /* fine-tune card size on small screens (optional) */
+  @media (max-width: 768px) {
+    .card-1 { width: 30vw; min-width: 120px; }
+  }
+
+@media (max-width: 768px) {
+    /* ====== HEAD (make visible and smaller on mobile) ====== */
+    .page4 .head {
+      /* reduce huge left padding that was pushing it off-screen */
+      padding-top: 3vh;
+      padding-bottom: 2vh;
+      padding-left: 5vw;
+      padding-right: 5vw;
+      text-align: center;
+      height: auto;
+    }
+  
+    /* smaller, responsive heading */
+    .page4 .head h1 {
+      font-size: 8.5vw;    /* scales with viewport width */
+      line-height: 1;
+      margin: 0;
+      font-weight: 400;
+    }
+  
+    /* center and shrink underline */
+    .page4 .head .underline {
+      width: 28%;
+      max-width: 120px;
+      margin: 1.2vh auto 0;
+      border-width: 1px;
+    }
+  
+    /* ====== SEC-1 (row layout on mobile, hide .direction-1) ====== */
+    .page4 .sec-1 {
+      display: -webkit-box;
+      display: -ms-flexbox;
+      display: flex;
+      -webkit-box-orient: horizontal;
+      -webkit-box-direction: normal;
+          -ms-flex-direction: row;
+              flex-direction: row;          /* keep card-1 & card-2 side-by-side */
+      -webkit-box-align: center;
+          -ms-flex-align: center;
+              align-items: center;
+      -webkit-box-pack: center;
+          -ms-flex-pack: center;
+              justify-content: center;
+      gap: 4vw;                     /* breathing room between the cards */
+      padding: 3vh 4vw;
+      height: auto;
+    }
+  
+    /* hide the direction bubble only on mobile */
+    .page4 .sec-1 .direction-1 {
+      display: none !important;
+    }
+  
+    /* set each card to ~30% of viewport width while preserving relative positioning
+       (images inside will keep their original behavior) */
+    .page4 .sec-1 .card-1,
+    .page4 .sec-1 .card-2 {
+      -webkit-box-flex: 0;
+          -ms-flex: 0 0 30vw;
+              flex: 0 0 30vw;     /* take 30% of the viewport width each */
+      max-width: 30vw;
+      min-width: 30vw;
+      position: relative;
+      overflow: hidden;
+      /* provide an intrinsic height so absolutely-positioned images inside can overlay correctly */
+      aspect-ratio: 3 / 4;
+      height: auto;
+    }
+  
+    /* Ensure images fill the card containers (this aligns with your existing absolute image rules
+       but does not change per-image offsets you already have) */
+    .page4 .sec-1 .card-1 img,
+    .page4 .sec-1 .card-2 img {
+      width: 100%;
+      height: 100%;
+      -o-object-fit: cover;
+         object-fit: cover;
+      /* keep existing position behavior (if already absolute in your CSS it remains) */
+    }
+
+    .page4 .sec-1 .card-2 .card-2-img-2 {
+        width: 95%;
+    }
+    .page4 .sec-1 .card-2 .card-2-img-1 {
+        width: 88%;
+        height: 90%;
+    }
+  
+    /* ====== SEC-2 (row layout on mobile, hide .direction-2, each card 30vw) ====== */
+    .page4 .sec-2 {
+      display: -webkit-box;
+      display: -ms-flexbox;
+      display: flex;
+      -webkit-box-orient: horizontal;
+      -webkit-box-direction: normal;
+          -ms-flex-direction: row;
+              flex-direction: row;          /* display three cards side-by-side on mobile as requested */
+      -webkit-box-align: center;
+          -ms-flex-align: center;
+              align-items: center;
+      -webkit-box-pack: center;
+          -ms-flex-pack: center;
+              justify-content: center;
+      gap: 4vw;
+      padding: 3vh 4vw;
+      padding-right: 8vw;
+      padding-left: 7vw;
+      height: auto;
+    }
+  
+    /* hide the direction bubble only on mobile */
+    .page4 .sec-2 .direction-2 {
+      display: none !important;
+    }
+  
+    /* each of the three cards takes ~30% of viewport width */
+    .page4 .sec-2 .sec-2-card-1,
+    .page4 .sec-2 .sec-2-card-2,
+    .page4 .sec-2 .sec-2-card-3 {
+      -webkit-box-flex: 0;
+          -ms-flex: 0 0 30vw;
+              flex: 0 0 30vw;
+      max-width: 30vw;
+      min-width: 30vw;
+      position: relative;
+      overflow: hidden;
+      aspect-ratio: 3 / 4;
+      height: auto;
+    }
+  
+    /* ensure their images fill the container without distortion */
+    .page4 .sec-2 .sec-2-card-1 img,
+    .page4 .sec-2 .sec-2-card-2 img,
+    .page4 .sec-2 .sec-2-card-3 img {
+      width: 100%;
+      height: 100%;
+      -o-object-fit: cover;
+         object-fit: cover;
+    }
+  
+    /* ====== Small-screen safety tweaks (very narrow devices) ====== */
+    @supports (max-width: 420px) {
+      .page4 .head h1 { font-size: 9.5vw; }
+      .page4 .sec-1 .card-1,
+      .page4 .sec-1 .card-2,
+      .page4 .sec-2 .sec-2-card-1,
+      .page4 .sec-2 .sec-2-card-2,
+      .page4 .sec-2 .sec-2-card-3 {
+        /* keep ~30% but allow a tiny bit of flexibility on extremely narrow screens */
+        -ms-flex-preferred-size: 30vw;
+            flex-basis: 30vw;
+        max-width: 30vw;
+      }
+    }
+  }
+
+  @media (max-width: 768px) {
+    /* reduce the big gap above sec-3 and make the section adapt to content */
+    .page4 .sec-3 {
+      margin-top: 3vh !important;
+      padding: 2.5vh 4vw !important;
+      height: auto;
+      display: -webkit-box;
+      display: -ms-flexbox;
+      display: flex;
+      -webkit-box-orient: horizontal;
+      -webkit-box-direction: normal;
+          -ms-flex-direction: row;
+              flex-direction: row;             /* about_me + that_me side-by-side */
+      -webkit-box-align: center;
+          -ms-flex-align: center;
+              align-items: center;             /* vertically center text & image */
+      -webkit-box-pack: justify;
+          -ms-flex-pack: justify;
+              justify-content: space-between;
+      gap: 4vw;
+      -webkit-box-sizing: border-box;
+              box-sizing: border-box;
+    }
+  
+    /* left column: text */
+    .page4 .sec-3 .about_me {
+      -webkit-box-flex: 0;
+          -ms-flex: 0 0 60%;
+              flex: 0 0 60%;
+      max-width: 60%;
+      width: 60%;
+      -webkit-box-sizing: border-box;
+              box-sizing: border-box;
+      padding-right: 1vw;
+    }
+  
+    /* h1 styling for mobile — readable, elegant and aligned with the image */
+    .page4 .sec-3 .about_me h1 {
+      margin: 0;
+      font-size: clamp(16px, 4.6vw, 20px); /* scales nicely with viewport */
+      line-height: 1.35;
+      font-weight: 300;                    /* light look similar to desktop */
+      text-align: left;                    /* left-aligned for readability */
+      color: #f0f0f0;                      /* visible on dark bg */
+      -webkit-hyphens: auto;
+          -ms-hyphens: auto;
+              hyphens: auto;
+      word-break: break-word;
+    }
+  
+    /* right column: image */
+    .page4 .sec-3 .that_me {
+      -webkit-box-flex: 0;
+          -ms-flex: 0 0 35%;
+              flex: 0 0 35%;
+      max-width: 35%;
+      width: 35%;
+      display: -webkit-box;
+      display: -ms-flexbox;
+      display: flex;
+      -webkit-box-align: center;
+          -ms-flex-align: center;
+              align-items: center;
+      -webkit-box-pack: center;
+          -ms-flex-pack: center;
+              justify-content: center;
+      -webkit-box-sizing: border-box;
+              box-sizing: border-box;
+      padding-left: 1vw;
+    }
+  
+    /* keep image resolution and aspect ratio intact, but fit to the column */
+    .page4 .sec-3 .that_me img {
+        margin-left: 7vw;
+      width: 50%;
+      height: 70%;
+      max-height: 45vh;    /* prevents image from overflowing vertically */
+      -o-object-fit: cover;
+         object-fit: cover;
+      display: block;
+      border-radius: 8px;  /* small radius for a polished look */
+    }
+  }
+  
+  /* Extra safety tweaks for very narrow phones */
+  @media (max-width: 420px) {
+    .page4 .sec-3 {
+      gap: 3vw;
+      padding: 2vh 3vw;
+      margin-top: 2.5vh !important;
+    }
+  
+    .page4 .sec-3 .about_me {
+      -ms-flex-preferred-size: 58%;
+          flex-basis: 58%;
+      max-width: 58%;
+      width: 58%;
+    }
+  
+    .page4 .sec-3 .that_me {
+      -ms-flex-preferred-size: 38%;
+          flex-basis: 38%;
+      max-width: 38%;
+      width: 38%;
+    }
+  
+    .page4 .sec-3 .about_me h1 {
+      font-size: clamp(14px, 5.8vw, 18px);
+      line-height: 1.35;
+    }
+  
+    .page4 .sec-3 .that_me img {
+      max-height: 38vh;
+    }
+  }
+  
+
+.page-5 {
+    height: 230vh;
+    width: 100%;
+    background-color: #111111;
+    position: relative;
+}
+.head {
+    padding-left: 20vw;
+    padding-right: 10vw;
+}
+.page5 .head h1 {
+    font-size: 7vw;
+    color: antiquewhite;
+    font-weight: 100;
+    font-family: Karla;
+}
+
+.page5 .underline {
+    border: 1px solid white;
+}
+
+.elem {
+    /* background-color: cadetblue; */
+    white-space: nowrap;
+    overflow-x: hidden;
+    overflow-y: hidden;
+    margin-bottom: -1vw;
+    cursor: none;
+}
+.elem h1{
+    display: inline-block;
+    font-size: 15vh;
+    color: transparent;
+    -webkit-text-stroke: 1px white;
+    font-family: Rubik;
+    margin-right: 16px;
+    -webkit-animation: ani linear infinite 15s;
+            animation: ani linear infinite 15s;
+}
+
+@-webkit-keyframes ani {
+    from {
+        -webkit-transform: translateX(0);
+                transform: translateX(0);
+    }
+    to {
+        -webkit-transform: translateX(calc(-100% - 20px));
+                transform: translateX(calc(-100% - 20px));
+    }
+}
+
+@keyframes ani {
+    from {
+        -webkit-transform: translateX(0);
+                transform: translateX(0);
+    }
+    to {
+        -webkit-transform: translateX(calc(-100% - 20px));
+                transform: translateX(calc(-100% - 20px));
+    }
+}
+
+.elem2 {
+    white-space: nowrap;
+    overflow-x: hidden;
+    overflow-y: hidden;
+    margin-bottom: -1vw;
+    cursor: none;
+}
+
+.elem2 h1 {
+    display: inline-block;
+    font-size: 15vh;
+    color: transparent;
+    -webkit-text-stroke: 1px white;
+    font-family: Rubik;
+    margin-right: 16px;
+    animation: ani linear reverse infinite 20s;
+}
+
+span {
+    color: transparent;
+    -webkit-text-stroke: 1px white;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+    font-size: 16vh;
+}
+
+/* ==== PAGE5 MOBILE RESPONSIVE FIX ==== */
+@media (max-width: 768px) {
+
+    /* Reduce the excessive space at the top */
+    .page5 {
+        margin-top: -320vw;
+        height: auto; /* Let content set the height */
+        padding-top: 20px; /* Small consistent top padding */
+    }
+
+    /* Head adjustments */
+    .page5 .head {
+        padding-left: 5vw;
+        padding-right: 5vw;
+        text-align: center;
+        margin-bottom: 10vw;
+    }
+
+    .page5 .head h1 {
+        font-size: 9vw; /* Slightly smaller but still prominent */
+        font-weight: 100;
+        margin-bottom: 3vw;
+    }
+
+    /* Smaller h1 text inside the marquee elements */
+    .page5 .elem h1,
+    .page5 .elem2 h1 {
+        font-size: 6vh; /* Reduced from 15vh for better mobile fit */
+        margin-right: 12px;
+        -webkit-text-stroke: 0.1px white;
+    }
+
+    /* Smaller span text to match */
+    .page5 span {
+        font-size: 7vh;
+        -webkit-text-stroke: 0.5px white;
+    }
+
+    /* Slow down marquee animation for readability */
+    .page5 .elem h1 {
+        -webkit-animation: ani linear infinite 25s;
+                animation: ani linear infinite 25s; /* was 15s */
+        -webkit-text-stroke: 0.5px white;
+    }
+    .page5 .elem2 h1 {
+        animation: ani linear reverse infinite 30s; /* was 20s */
+        -webkit-text-stroke: 0.5px white;
+    }
+}
+
+
+.footer {
+    min-height: 100vh;
+    width: 100%;
+    background-color: #111111;
+    padding-top: 15vh;
+    padding-left: 80vh;
+    padding-right: 5vw;
+    color: white;
+}
+
+.footer .start h1{
+    font-size: 10vh;
+    font-weight: 500;
+    -webkit-transition: all ease 0.5s;
+    -o-transition: all ease 0.5s;
+    transition: all ease 0.5s;
+    cursor: none;
+    color: white;
+}
+
+.footer .start h1 i{
+    -webkit-text-stroke: 1px white;
+    color: transparent;
+}
+
+.footer .three-boxes {
+    min-height: 50vh;
+    width: 100%;
+    /* background-color: cornsilk; */
+    display: -webkit-box;
+    display: -ms-flexbox;
+    display: flex;
+    padding-top: 13vh;
+    border-top: 1px solid white;
+    border-bottom: 1px solid white;
+}
+.three-boxes .box-1, .box-2, .box-3 {
+    width: 30%;
+}
+
+.footer h4 {
+    font-size: 1.7vw;
+    font-weight: 200;
+    cursor: none;
+}
+
+.three-boxes h3 {
+    font-weight: 600;
+    font-family: Quicksand;
+    cursor: pointer;
+}
+
+@media (max-width: 768px) {
+    .footer {
+        padding: 5vh 6vw;
+        min-height: auto; /* remove forced height for small screens */
+    }
+
+    .footer .start h1 {
+        font-size: 5vh; /* smaller heading for mobile */
+        text-align: center;
+    }
+
+    .footer .three-boxes {
+        -webkit-box-orient: vertical;
+        -webkit-box-direction: normal;
+            -ms-flex-direction: column;
+                flex-direction: column;
+        -webkit-box-align: center;
+            -ms-flex-align: center;
+                align-items: center;
+        padding-top: 5vh;
+        gap: 4vh;
+    }
+
+    .three-boxes .box-1,
+    .three-boxes .box-2,
+    .three-boxes .box-3 {
+        width: 100%;
+        text-align: center;
+    }
+
+    .footer h4 {
+        font-size: 1rem;
+        margin-top: 3vh;
+    }
+}
+
+
+/* =========================
+   Responsive Loader Section
+   ========================= */
+
+/* Tablets and small laptops */
+@media (max-width: 1024px) {
+    .loader {
+        padding-top: 15vw;
+        padding-left: 6vw;
+    }
+
+    .line .line1-part1 {
+        font-size: 12vw;
+        margin-right: 20px;
+        width: auto;
+        padding: 0 1vw;
+    }
+
+    .line1-part1 h5,
+    .line1-part1 h6 {
+        font-size: 8vw;
+        padding-top: 1vh;
+    }
+
+    .line h1 {
+        font-size: 8vw;
+    }
+
+    .line h2 {
+        font-size: 7vw;
+        margin-left: 20px;
+    }
+}
+
+/* Mobiles */
+@media (max-width: 768px) {
+    .loader {
+        padding-top: 25vw;
+        padding-left: 4vw;
+    }
+
+    .loader .line {
+        -ms-flex-wrap: wrap;
+            flex-wrap: wrap;
+        gap: 2vw;
+    }
+
+    .line .line1-part1 {
+        font-size: 10vw;
+        margin-right: 0;
+        width: auto;
+        padding: 0 2vw;
+    }
+
+    .line1-part1 h5,
+    .line1-part1 h6 {
+        font-size: 7vw;
+        padding-top: 0;
+    }
+
+    .line h1 {
+        font-size: 9vw;
+    }
+
+    .line h2 {
+        font-size: 8vw;
+        padding-top: 1vh;
+        margin-left: 0;
+    }
+}
+
+/* Very small devices */
+@media (max-width: 480px) {
+    .loader {
+        padding-top: 30vw;
+        padding-left: 3vw;
+    }
+
+    .line .line1-part1 {
+        font-size: 11vw;
+    }
+
+    .line1-part1 h5,
+    .line1-part1 h6 {
+        font-size: 8vw;
+    }
+
+    .line h1 {
+        font-size: 10vw;
+    }
+
+    .line h2 {
+        font-size: 9vw;
+    }
+}
+
+/* Responsive adjustments for landing-page */
+@media (max-width: 768px) {
+    /* Navbar font size smaller for better spacing */
+    .navBar {
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-align: center;
+            -ms-flex-align: center;
+                align-items: center;
+        -webkit-box-pack: center;
+            -ms-flex-pack: center;
+                justify-content: center;
+    }
+
+    .navBar h2 {
+        font-size: 0.8rem; /* Reduced font size */
+        padding: 0.4rem;
+    }
+
+    /* Ensure profile logo has enough room */
+    .profile-logo {
+        width: 30px;
+        height: 30px;
+        -ms-flex-negative: 0;
+            flex-shrink: 0;
+    }
+
+    /* Make rotating image take 70% of screen height */
+    .rotating-image {
+        width: 70vw;
+        height: auto;
+        max-height: 70vh;
+    }
+
+    /* Adjust GRAPHOS heading size */
+    .graphos-heading {
+        font-size: 1.5rem;
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .profile-logo {
+        width: 30px;
+        height: 30px;
+        -ms-flex-negative: 0;
+            flex-shrink: 0;
+    }
+
+    .navBar {
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-align: center;
+            -ms-flex-align: center;
+                align-items: center;
+        -webkit-box-pack: center;
+            -ms-flex-pack: center;
+                justify-content: center;
+    }
+
+    /* Even smaller navbar for very small devices like iPhone SE */
+    .navBar h2 {
+        font-size: 0.9rem;
+        padding: 0.3rem;
+    }
+
+    /* Rotating image larger for tiny screens */
+    .rotating-image {
+        width: 90vw;
+        max-height: 90vh;
+    }
+
+    /* Center and shrink GRAPHOS slightly */
+    .graphos-heading {
+        font-size: 1.3rem;
+        text-align: center;
+    }
+}
+
+/* PAGE 2 RESPONSIVE FIX */
+@media screen and (max-width: 768px) {
+    .page2 {
+      display: -webkit-box;
+      display: -ms-flexbox;
+      display: flex;
+      -webkit-box-orient: vertical;
+      -webkit-box-direction: normal;
+          -ms-flex-direction: column;
+              flex-direction: column;
+      -webkit-box-align: center;
+          -ms-flex-align: center;
+              align-items: center;
+      padding: 15px;
+    }
+  
+    /* Paragraph above video/image */
+    .page2 .at {
+      width: 100%;
+      padding: 15px;
+      font-size: 1rem; /* readable on small devices */
+      text-align: center; /* looks cleaner on mobile */
+      line-height: 1.5;
+      margin-bottom: 15px; /* space between text and video */
+    }
+  
+    /* Video wrapper */
+    .page2 .for-video {
+      position: relative;
+      width: 100%;
+      max-width: 100%;
+      overflow: hidden;
+    }
+  
+    .page2 .for-video video {
+      width: 100%;
+      height: auto;
+      -o-object-fit: cover;
+         object-fit: cover; /* keeps aspect ratio */
+    }
+  
+    /* Overlayed image */
+    .page2>img {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      -webkit-transform: translate(-50%, -50%);
+          -ms-transform: translate(-50%, -50%);
+              transform: translate(-50%, -50%);
+      max-width: 90%;
+      height: auto;
+      -o-object-fit: contain;
+         object-fit: contain;
+      pointer-events: none; /* no accidental clicks */
+    }
+  }
+
+  /* Tablet & Medium Screens */
+@media screen and (max-width: 1023px) and (min-width: 768px) {
+    .page2 {
+        display: -webkit-box;
+        display: -ms-flexbox;
+        display: flex;
+        -webkit-box-orient: vertical;
+        -webkit-box-direction: normal;
+            -ms-flex-direction: column;
+                flex-direction: column;
+        -webkit-box-align: center;
+            -ms-flex-align: center;
+                align-items: center;
+        text-align: center; /* keeps paragraph readable */
+        padding: 20px;
+    }
+
+    .page2 .at {
+        max-width: 90%;
+        font-size: 1.1rem;
+        line-height: 1.6;
+        margin-bottom: 20px;
+    }
+
+    .page2 .for-video {
+        position: relative;
+        width: 90%;
+        max-width: 700px;
+    }
+
+    .page2 .for-video video {
+        width: 100%;
+        height: auto;
+    }
+
+    .page2>image {
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: auto;
+        -o-object-fit: cover;
+           object-fit: cover;
+        pointer-events: none;
+    }
+}
+
+._canvas_container {
+    z-index: 999999 !important;
+    pointer-events: none;
+}
